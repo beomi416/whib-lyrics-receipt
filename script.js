@@ -4,7 +4,7 @@ const defaultSongs = [
   {title:"DIZZY", lyric:"평범한 일상은 out, 숨겨둔 소원을 shout"},
   {title:"KICK IT", lyric:"Now 모두 모이자 해보자 뭐든지!"},
   {title:"IN THE MOOD", lyric:"우연인 듯 멈춘 순간 나는 네게 빠져버렸어 YOU"},
-  {title:"KICK IT", lyric:"심장 가득 차오르는 설레임 Boom! 터트려 도파민"},
+  {title:"배로", lyric:"심장 가득 차오르는 설레임 Boom! 터트려 도파민"},
 ];
 let songs = JSON.parse(localStorage.getItem("whibSongs") || "null") || defaultSongs;
 let saved = JSON.parse(localStorage.getItem("whibReceipts") || "[]");
