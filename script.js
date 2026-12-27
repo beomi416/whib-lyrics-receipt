@@ -8,6 +8,17 @@ const defaultSongs = [
   {title:"해!", lyric:"끝없이 빛나 영원해!"},
   {title:"BANG OUT", lyric:"Don't knock us 펼쳐가 It's my life"},
   {title:"still typing..", lyric:"시간이 지나간다 해도 영원이란 말은 이곳에"},
+  {title:"ROCK THE NATION", lyric:"내 목소린 저기 행성까지 닿지 I'm an alien"},
+  {title:"WHO'S THE NEXT", lyric:"걸음은 빠르고 매끈!"},
+  {title:"DDANG", lyric:"I just 원해 one, one and one ddang, one ddang"},
+  {title:"ELEVATE", lyric:"We rise to the skyline"},
+  {title:"NO SHINE", lyric:"상처는 가려도 Back all 아픈 저 소음은 Mute all"},
+  {title:"청사진", lyric:"이 장면을 담아 영원히 바래지 않도록"},
+  {title:"CHERRY PIE", lyric:"계속 널 원해 CHEERY PIE"},
+  {title:"MOTTO", lyric:"M-O-double T-O, all the wat Motto"},
+  {title:"CAN'T STOP=NOT FOUND", lyric:"Stay close 걱정마, Lost one 돌아와"},
+  {title:"MAKE IT", lyric:"봄 여름 가을 겨울 다 설렘에 물들어가 늘 같은 시간 속 너와 나"},
+  {title:"First Love Never Die", lyric:"You're my first love, first love never die"},
 ];
 let songs = JSON.parse(localStorage.getItem("whibSongs") || "null") || defaultSongs;
 let saved = JSON.parse(localStorage.getItem("whibReceipts") || "[]");
