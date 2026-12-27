@@ -44,7 +44,6 @@ function fillReceipt(r){$("receiptDate").textContent=r.date;$("receiptSong").tex
 $("drawButton").addEventListener("click",draw);
 $("saveButton").addEventListener("click",()=>{if(!current)return;if(saved.some(x=>x.code===current.code)){toast("이미 보관한 영수증이에요!");return;}saved.unshift(current);persist();renderSaved();toast("영수증을 보관했어요 ♡");});
 $("historyToggle").addEventListener("click",()=>$("collection").scrollIntoView({behavior:"smooth"}));
-$("manageSongs").addEventListener("click",()=>{$("songEditor").hidden=false;renderSongs();$("songEditor").scrollIntoView({behavior:"smooth"});});
 $("closeEditor").addEventListener("click",()=>$("songEditor").hidden=true);
 $("addSong").addEventListener("click",()=>{const title=$("songTitle").value.trim(),lyric=$("songLyric").value.trim();if(!title||!lyric){toast("곡 제목과 문구를 모두 입력해 주세요.");return;}songs.push({title,lyric});persist();$("songTitle").value="";$("songLyric").value="";renderSongs();toast("목록에 추가했어요!");});
 function renderSongs(){
