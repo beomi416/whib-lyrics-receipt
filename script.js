@@ -1,8 +1,9 @@
 const $ = (id) => document.getElementById(id);
 const defaultSongs = [
-  {title:"오늘의 첫 번째 행운", lyric:"오늘은 작은 반짝임이\\n너의 하루를 가득 채우길 ♡"},
-  {title:"너에게 보내는 마음", lyric:"평범한 하루도 특별해지는 건\\n언제나 네가 있기 때문이야."},
-  {title:"우리의 계절", lyric:"서로의 빛을 따라 걷는\\n가장 다정한 순간."}
+  {title:"BANG!", lyric:"모두 주목해 특별한 내 모습에"},
+  {title:"DIZZY", lyric:"평범한 일상은 out, 숨겨둔 소원을 shout"},
+  {title:"KICK IT", lyric:"Now 모두 모이자 해보자 뭐든지!"}
+  {title:"IN THE MOOD", lyric:"Now 모두 모이자 해보자 뭐든지!"}
 ];
 let songs = JSON.parse(localStorage.getItem("whibSongs") || "null") || defaultSongs;
 let saved = JSON.parse(localStorage.getItem("whibReceipts") || "[]");
