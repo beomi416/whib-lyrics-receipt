@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e7">
+  <title>WHIB LYRICS RECEIPT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="홈">WHIB <span>♡</span></a>
+      <span class="top-note">A LITTLE FAN-MADE PROJECT</span>
+      <button class="icon-button" id="historyToggle" aria-label="모은 영수증 보기">♡ <span id="savedCount">0</span></button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="sparkle s1">✳</div><div class="sparkle s2">✦</div>
+        <p class="eyebrow">WHIB · DRAW YOUR LYRICS</p>
+        <h1>오늘의 가사<br><em>영수증</em> 뽑기</h1>
+        <p class="intro">휘브의 노래와 함께하는 작은 랜덤 뽑기.<br>오늘 나에게 도착한 한 줄을 확인해 봐!</p>
+        <div class="sticker">made with<br>♡ for WHIB</div>
+      </section>
+
+      <section class="machine-card">
+        <div class="machine-top"><span>LYRICS MACHINE</span><span class="machine-light">● READY</span></div>
+        <div class="machine-screen">
+          <div class="screen-stars">✧　·　✦　·　✧</div>
+          <div class="screen-title">YOUR LUCKY<br>LYRICS</div>
+          <div class="screen-sub">PRESS THE BUTTON!</div>
+        </div>
+        <button class="draw-button" id="drawButton"><span>✦</span> 영수증 뽑기 <span>✦</span></button>
+        <p class="machine-hint">한 번 누르면 오늘의 영수증이 나와요</p>
+      </section>
+
+      <section class="receipt-wrap" id="receiptWrap" hidden>
+        <div class="receipt" id="receipt">
+          <div class="receipt-logo">WHIB <span>♡</span></div>
+          <div class="receipt-small">YOUR DAILY LYRICS RECEIPT</div>
+          <div class="receipt-divider">＊ · ＊ · ＊ · ＊ · ＊</div>
+          <div class="receipt-date" id="receiptDate"></div>
+          <div class="receipt-song" id="receiptSong"></div>
+          <div class="receipt-lyric" id="receiptLyric"></div>
+          <div class="receipt-message" id="receiptMessage"></div>
+          <div class="receipt-divider">＊ · ＊ · ＊ · ＊ · ＊</div>
+          <div class="receipt-footer">TODAY IS YOUR DAY!<br>THANK YOU, ALWAYS ♡</div>
+          <div class="receipt-code" id="receiptCode"></div>
+        </div>
+        <div class="receipt-actions">
+          <button class="secondary-button" id="saveButton">♡ 보관하기</button>
+          <button class="secondary-button" id="downloadButton">↓ 이미지 저장</button>
+          <button class="secondary-button" id="shareButton">↗ 공유하기</button>
+        </div>
+        <p class="tiny-note">가사는 직접 입력한 문구 또는 직접 이용 허락을 받은 문구를 등록해 사용해 주세요.</p>
+      </section>
+
+      <section class="collection" id="collection">
+        <div class="section-heading"><div><p class="eyebrow">YOUR LITTLE ARCHIVE</p><h2>모은 영수증 <span>♡</span></h2></div><button class="text-button" id="manageSongs">가사 관리 +</button></div>
+        <div class="empty-state" id="emptyState"><span>୨୧</span><p>아직 모은 영수증이 없어요.<br>첫 번째 행운을 뽑아볼까요?</p></div>
+        <div class="saved-grid" id="savedGrid"></div>
+      </section>
+
+      <section class="song-editor" id="songEditor" hidden>
+        <div class="section-heading"><div><p class="eyebrow">MY WHIB PLAYLIST</p><h2>노래 & 문구 관리</h2></div><button class="text-button" id="closeEditor">닫기 ×</button></div>
+        <p class="editor-help">곡 제목과 직접 입력했거나 사용 허락을 받은 가사·문구를 등록하면 랜덤 영수증에 반영돼요. 입력한 내용은 이 브라우저에 저장됩니다.</p>
+        <label>곡 제목<input id="songTitle" maxlength="60" placeholder="예: 곡 제목을 입력해 주세요"></label>
+        <label>가사 또는 문구<textarea id="songLyric" maxlength="240" rows="3" placeholder="직접 입력한 문구를 적어 주세요."></textarea></label>
+        <button class="draw-button editor-add" id="addSong">+ 목록에 추가하기</button>
+        <div id="songList" class="song-list"></div>
+      </section>
+    </main>
+
+    <footer><p>THIS IS A NON-COMMERCIAL FAN-MADE PROJECT</p><p>WHIB ♡ WITH LOVE</p><small>본 사이트는 공식 사이트가 아닌 비공식 팬메이드 프로젝트입니다.</small></footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
